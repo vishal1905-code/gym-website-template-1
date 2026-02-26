@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inferno Fitness</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Inferno<span>Fitness</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Ignite Your Strength. Transform Your Life.</h1>
+          <p>Personalized coaching · Science-backed programs · Community-driven results. Join Inferno Fitness and reach your peak.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#contact">Get Started</a>
+            <a class="btn btn-outline" href="#programs">View Programs</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <div class="card-shadow">
+            <img src="images/hero-placeholder.png" alt="Athlete lifting weights placeholder" onerror="this.style.display='none'" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2>About Inferno Fitness</h2>
+          <p>We combine expert coaching, customized programming, and a relentless community culture to help athletes and beginners alike crush their goals. Our trainers prioritize sustainable progress, technique, and safety.</p>
+          <ul class="about-features">
+            <li>Certified Coaches</li>
+            <li>Individual Progress Plans</li>
+            <li>Flexible Scheduling</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <strong>10k+</strong>
+            <span>Members</span>
+          </div>
+          <div class="stat">
+            <strong>250+</strong>
+            <span>Programs Delivered</span>
+          </div>
+          <div class="stat">
+            <strong>98%</strong>
+            <span>Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="programs">
+      <div class="container">
+        <h2 class="section-title">Our Training Programs</h2>
+        <div class="program-grid">
+          <article class="program-card">
+            <div class="program-header">
+              <h3>Strength Training</h3>
+            </div>
+            <p>Build foundational strength with progressive overload, structured cycles, and personalized technique coaching for maximum results.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+
+          <article class="program-card">
+            <div class="program-header">
+              <h3>CrossFit</h3>
+            </div>
+            <p>High-intensity functional fitness combining weightlifting, gymnastics, and metabolic conditioning for total body transformation.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+
+          <article class="program-card">
+            <div class="program-header">
+              <h3>Personal Training</h3>
+            </div>
+            <p>One-on-one coaching tailored to your goals, fitness level, and schedule with dedicated attention and expert guidance.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+
+          <article class="program-card">
+            <div class="program-header">
+              <h3>Yoga</h3>
+            </div>
+            <p>Build flexibility, strength, and mental clarity through guided yoga sessions designed for all fitness levels and experience.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+
+          <article class="program-card">
+            <div class="program-header">
+              <h3>Zumba</h3>
+            </div>
+            <p>Dance-based cardio fitness combining rhythm, energy, and fun while burning calories and improving cardiovascular health.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+
+          <article class="program-card">
+            <div class="program-header">
+              <h3>HIIT</h3>
+            </div>
+            <p>High-intensity interval training maximizing calorie burn and metabolic rate through intense bursts and strategic recovery periods.</p>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Membership Plans</h2>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3 class="plan-name">Basic Plan</h3>
+            <div class="price">
+              <span class="currency">₹</span><span class="amount">1499</span>
+              <span class="period">/month</span>
+            </div>
+            <ul class="features">
+              <li>Access to gym equipment</li>
+              <li>Locker facility</li>
+              <li>Water & towel service</li>
+              <li>Member community access</li>
+            </ul>
+            <button class="join-btn" data-plan="Basic Plan">Join Now</button>
+          </div>
+
+          <div class="pricing-card popular">
+            <div class="popular-badge">Most Popular</div>
+            <h3 class="plan-name">Pro Plan</h3>
+            <div class="price">
+              <span class="currency">₹</span><span class="amount">2499</span>
+              <span class="period">/month</span>
+            </div>
+            <ul class="features">
+              <li>Full gym equipment access</li>
+              <li>8 personal training sessions</li>
+              <li>Nutrition consultation</li>
+              <li>Premium locker & amenities</li>
+            </ul>
+            <button class="join-btn" data-plan="Pro Plan">Join Now</button>
+          </div>
+
+          <div class="pricing-card">
+            <h3 class="plan-name">Elite Plan</h3>
+            <div class="price">
+              <span class="currency">₹</span><span class="amount">3999</span>
+              <span class="period">/month</span>
+            </div>
+            <ul class="features">
+              <li>24/7 gym access</li>
+              <li>Unlimited personal training</li>
+              <li>Dedicated fitness coach</li>
+              <li>Priority class booking</li>
+            </ul>
+            <button class="join-btn" data-plan="Elite Plan">Join Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <div class="contact-form-wrap">
+          <h2>Contact Us</h2>
+          <p>Have questions or ready to start? Send us a message and we’ll get back within 24 hours.</p>
+          <form class="contact-form" action="#" method="post" onsubmit="return false;">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals"></textarea>
+            </div>
+            <div class="form-row form-actions">
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <button class="btn btn-outline" type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+        <aside class="contact-info">
+          <div class="info-card">
+            <h3>Visit Us</h3>
+            <p>123 Inferno Ave, Suite 100<br />Metropolis, NY</p>
+          </div>
+          <div class="info-card">
+            <h3>Hours</h3>
+            <p>Mon-Fri: 5am - 10pm<br />Sat-Sun: 7am - 8pm</p>
+          </div>
+          <div class="info-card">
+            <h3>Contact</h3>
+            <p>Email: hello@inferno.fit<br />Phone: (555) 555-0123</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>&copy; <span id="year"></span> Inferno Fitness. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#programs">Programs</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div id="booking-modal-overlay" class="modal-overlay"></div>
+  <div id="booking-modal" class="booking-modal">
+    <div class="modal-content">
+      <h2>Join <span id="modal-plan">Basic Plan</span></h2>
+      <form id="booking-form">
+        <div id="booking-success" class="success-message"></div>
+        <div class="form-group">
+          <label for="modal-name">Full Name</label>
+          <input type="text" id="modal-name" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="modal-email">Email</label>
+          <input type="email" id="modal-email" placeholder="Enter your email" required />
+        </div>
+        <div class="form-group">
+          <label for="modal-phone">Phone Number</label>
+          <input type="tel" id="modal-phone" placeholder="Enter your phone number" required />
+        </div>
+        <div class="modal-buttons">
+          <button type="button" id="confirm-booking" class="btn-confirm">Confirm Booking</button>
+          <button type="button" id="close-modal" class="btn-cancel">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script>
+    emailjs.init("PRV9V34SD4MauMl57");
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
